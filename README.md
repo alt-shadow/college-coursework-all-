@@ -1,2 +1,2 @@
 # college-coursework-all-
-all code and projects!
+all codes and projects!
